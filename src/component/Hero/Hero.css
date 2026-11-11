@@ -12,7 +12,7 @@
     /* display: block; */
     width: 686px;
     height: 227px;
-    font-size: 72px;
+    font-size: 60px;
     letter-spacing: -2.88;
     font-weight: 700px;
     font-style: Bold;
@@ -40,10 +40,11 @@
     font-size: 16px;
     line-height: 24px;
     cursor: pointer;
+    
 }
 .tit-hero .btn2{
     position: relative;
-    width: 279.41px;
+    width: 250px;
     height: 58px;
     border-radius: 999px;
     padding: 16px 40px 16px 40px;
@@ -53,6 +54,7 @@
     line-height: 24px;  
     margin-left: 15px;
     margin-top: 25px;
+    
     cursor: pointer;
 }
 .tit-hero .icon-hero{
@@ -227,7 +229,7 @@ text-transform: uppercase;
     margin-top: 100px;
 }
 .p-bulding{
-    font-family: Inter;
+    /* font-family: Inter; */
 font-weight: 600;
 font-style: Semi Bold;
 font-size: 16px;
@@ -240,8 +242,8 @@ color: rgba(45, 46, 128, 1);
 .info-bulding h2{
    width: 461.3332824707031px;
    height: 120px;
-   font-family: Manrope;
-  font-weight: 700;
+   /* font-family: Manrope; */
+  /* font-weight: 700; */
   font-style: Bold;
   font-size: 48px;
   line-height: 60px;
@@ -251,8 +253,8 @@ color: rgba(45, 46, 128, 1);
 .p11-bulding{
     width: 461.3332824707031px;
     height: 144px;
-    font-family: Inter;
-    font-weight: 400;
+    /* font-family: Inter; */
+    /* font-weight: 400; */
     font-style: Regular;
     font-size: 16px;
     line-height: 24px;
@@ -269,7 +271,7 @@ color: rgba(45, 46, 128, 1);
  .icon-bulding{
     position: absolute;
     color:rgba(45, 46, 128, 1);
-    top: 295px;
+    top: 360px;
     left: 160px;
 }
 .img3{
@@ -326,7 +328,7 @@ color: rgba(255, 255, 255, 1);
 }
 .tit-sec4 h2{
 
-font-weight: 700;
+/* font-weight: 700; */
 font-size: 48px;
 line-height: 55.2px;
 letter-spacing: -1.44px;
@@ -334,8 +336,8 @@ vertical-align: middle;
 color: rgba(45, 46, 128, 1);
 }
 .tit-sec4 p{
-font-family: Inter;
-font-weight: 400;
+/* font-family: Inter;
+font-weight: 400; */
 font-style: Regular;
 font-size: 16px;
 line-height: 50px;
@@ -353,8 +355,8 @@ vertical-align: middle;
 
 }
 .num-year{
-font-family: Inter;
-font-weight: 700;
+/* font-family: Inter;
+font-weight: 700; */
 font-style: Regular;
 font-size: 48px;
 letter-spacing: -1.44px;
@@ -363,8 +365,8 @@ color: rgba(45, 46, 128, 0.5);
 
 }
 .info-img-left h4{
-font-family: Inter;
-font-weight: 600;
+/* font-family: Inter;
+font-weight: 600; */
 font-style: Regular;
 font-size: 24px;
 line-height: 31.2px;
@@ -374,7 +376,7 @@ letter-spacing: -0.24px;
 width: 486px;
 height: 77px;
 margin-left: -330px;
-color: rgba(87, 94, 112, 1);
+/* color: rgba(87, 94, 112, 1); */
 
 }
 .info-img-left .img-sec4{
@@ -388,8 +390,8 @@ color: rgba(87, 94, 112, 1);
 
 }
 .info2-img-left h4{
-font-family: Inter;
-font-weight: 600;
+/* font-family: Inter;
+font-weight: 600; */
 font-style: Regular;
 font-size: 24px;
 line-height: 31.2px;
@@ -399,7 +401,7 @@ letter-spacing: -0.24px;
   width: 486px;
   height: 77px;
   margin-left: -330px;
-  color: rgba(87, 94, 112, 1);
+  /* color: rgba(87, 94, 112, 1); */
 }
 
 .line-sec4{
@@ -423,8 +425,8 @@ letter-spacing: -0.24px;
   border-radius: 24px;
 }
 .img-right .num2-year{
-font-family: Inter;
-font-weight: 700;
+/* font-family: Inter;
+font-weight: 700; */
 font-size: 48px;
 letter-spacing: -1.44px;
 margin: -65px 300px;
@@ -435,7 +437,7 @@ color: rgba(45, 46, 128, 0.5);
      height: 77px;
      margin-left: 300px;
      margin-top: -60px;
-     color: rgba(87, 94, 112, 1);
+     /* color: rgba(87, 94, 112, 1); */
 }
 .img4-sec4{
      border-radius: 24px;
